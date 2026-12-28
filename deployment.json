@@ -1,8 +1,8 @@
 {
   "site": "https://lovbook.app",
-  "sourceCommit": "1687f7d85eae4399927887ed3ac8feac980cd150",
-  "generatedAt": "2026-12-28T05:25:46.562Z",
+  "sourceCommit": "b3015df7e0ada296653f120f7ffca9c4696def89",
+  "generatedAt": "2026-12-28T06:12:38.373Z",
   "files": 124,
-  "bytes": 3189986,
-  "manifestSha256": "0758a91e4a573c477d2bf19796e4494bbe4b44961ebe136213c68c1c6b6de0c2"
+  "bytes": 3190199,
+  "manifestSha256": "1465323de0de08278b33a2ab136d384b95bcb7272b324b8a321e3015c6059dc6"
 }

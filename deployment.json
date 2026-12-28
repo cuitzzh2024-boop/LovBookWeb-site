@@ -1,8 +1,8 @@
 {
-  "site": "https://cuitzzh2024-boop.github.io/LovBookWeb-site",
-  "sourceCommit": "1d71dc871e1833d15892a42d60aa5179121b9256",
-  "generatedAt": "2026-12-21T08:37:03.968Z",
-  "files": 123,
-  "bytes": 3320120,
-  "manifestSha256": "5fe831ddf9d09a6fa528128e5ae20e88f65a5f19a317ed87953e991e1fdd92e0"
+  "site": "https://lovbook.app",
+  "sourceCommit": "1687f7d85eae4399927887ed3ac8feac980cd150",
+  "generatedAt": "2026-12-28T05:25:46.562Z",
+  "files": 124,
+  "bytes": 3189986,
+  "manifestSha256": "0758a91e4a573c477d2bf19796e4494bbe4b44961ebe136213c68c1c6b6de0c2"
 }

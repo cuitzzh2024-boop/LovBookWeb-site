@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cuitzzh2024-boop.github.io/LovBookWeb-site/sitemap.xml
+Sitemap: https://lovbook.app/sitemap.xml
